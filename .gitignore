@@ -1,0 +1,26 @@
+# dependências
+node_modules/
+
+# build
+dist/
+
+# logs e caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+*.local
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# ambiente
+.env
+.env.local
+.env.*.local
+
+# backups
+*.zip
